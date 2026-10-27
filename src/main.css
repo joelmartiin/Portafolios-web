@@ -1,0 +1,18 @@
+/* . para clases, # para id */
+
+.header {
+    display: flex;
+    padding-left: 1rem;
+    padding-top:1rem;
+    align-items:center;
+}
+
+.apartados-header {
+    margin-left: auto;
+    padding-right: 3rem;
+}
+
+.enlace {
+    text-decoration: none;
+    color: inherit;      
+}
