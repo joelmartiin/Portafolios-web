@@ -1,44 +1,141 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolios-web</title>
-    <link rel="stylesheet" href="./src/reset.css">
-    <link rel="stylesheet" href="./src/main.css">
-    <script type="module" src="/src/main.js"></script>
+<!DOCTYPE html>
+<html lang="es">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Joel Martin — Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+</head>
 
-  </head>
-  <body>
-    <div id="app">
-      <header class="header">
-        <h2 class="nombre-header">Joel Martín (posible logo)</h2>
-        <div class="apartados-header">
-          <a href="#" class="enlace">Contacta conmigo</a>
-          <a href="#sobre-mi" class="enlace">Sobre mi</a>
-          <a href="#" class="enlace">Proyectos</a>
-          <a href="#" class="enlace">Carrera</a>
-        </div>
-      </header>
+<body>
+    <div class="page">
+        <nav>
+            <a class="logo" href=""><img src="./logo-j-oscuro.svg"> Joel Martín Otero</a>
+            <div class="links"><a href="#sobre-mi">Personal</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></div>
+            <a class="btn" href="#contacto">Hablemos</a>
+        </nav>
 
-      <main id="pagina-principal" class="pagina-principal">
-        <div class="nombre-titulo titulo">
-          <h1>Joel <br> Martín</h1>
+        <header class="hero">
+            <div class="hero-photo" role="img" aria-label="Espacio para tu foto"><img src="./src/assets/Foto perfil.PNG" alt=""></div>
+            <h1>Web<br>Developer</h1>
+        </header>
+
+        <div class="marquee" aria-label="Marcas con las que he trabajado">
+    <div class="track">
+        <div class="group">
+            <span class="pill"><img src="./html5.svg" alt="HTML5"></span>
+            <span class="pill"><img src="./css_old.svg" alt="CSS"></span>
+            <span class="pill"><img src="./javascript.svg" alt="JavaScript"></span>
+            <span class="pill"><img src="./java.svg" alt="Java"></span>
+            <span class="pill"><img src="./php_dark.svg" alt="PHP"></span>
+            <span class="pill"><img src="./python.svg" alt="Python"></span>
+            <span class="pill"><img src="./git.svg" alt="Git"></span>
+            <span class="pill"><img src="./github_dark.svg" alt="GitHub"></span>
         </div>
-        <div class="nombre-titulo-desplegable titulo">
-          <h1>Joel <br> Martín</h1>
-        </div>
-        <h2 class="titulos-categorias" id="sobre-mi">Sobre mi</h2>
-        <div class="sobre-mi">
-          <div><img alt="Foto de carnet" src="./src/assets/Foto perfil.PNG" class="foto-sobre-mi"></div>
-          <div class="texto-sobre-mi"><p>texto</p></div>
-        </div>
-      </main>
     </div>
-  </body>
+</div>
+
+        <section class="about" id="sobre-mi">
+            <div>
+                <span class="chip">Sobre mí</span>
+                <h2>Programar empezó como curiosidad y se ha convertido en mi pasión</h2>
+            </div>
+            <p class="side">Estoy terminando el grado superior de Desarrollo de Aplicaciones Web y busco mi primera oportunidad en un equipo donde seguir aprendiendo.</p>
+            <div class="img" role="img" aria-label="Espacio para una foto de trabajo"></div>
+            <div class="stats">
+                <div><b>+10</b><span>Proyectos completados</span></div>
+                <div><b>2 años</b><span>De formación en DAW</span></div>
+                <div><b>+6</b><span>Tecnologias que manejo</span></div>
+            </div>
+        </section>
+
+        <section class="proj" id="proyectos">
+            <span class="chip">Proyectos</span>
+            <h2>Trabajo seleccionado</h2>
+            <div class="grid">
+                <a class="card" href="#">
+                    <div class="img"></div>
+                    <h3>Nombre del proyecto</h3>
+                    <p>App móvil · 2026</p>
+                </a>
+                <a class="card" href="#">
+                    <div class="img" style="background:linear-gradient(120deg,#b9c6d3,#e4e9ee)"></div>
+                    <h3>Nombre del proyecto</h3>
+                    <p>Producto SaaS · 2025</p>
+                </a>
+                <a class="card" href="#">
+                    <div class="img" style="background:linear-gradient(120deg,#d9bfb4,#efe3dc)"></div>
+                    <h3>Nombre del proyecto</h3>
+                    <p>Sitio web · 2025</p>
+                </a>
+                <a class="card" href="#">
+                    <div class="img" style="background:linear-gradient(120deg,#bfd2c4,#e3ede6)"></div>
+                    <h3>Nombre del proyecto</h3>
+                    <p>Sistema de diseño · 2024</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="exp" id="experiencia">
+            <div class="exp-head">
+                <div>
+                    <span class="chip">Experiencia</span>
+                    <h2>Un resumen anual de mi evolución</h2>
+                </div>
+                <p class="side">Un recorrido por mi formación y los proyectos en los que he ido creciendo como desarrollador web.</p>
+            </div>
+
+            <div class="exp-list">
+                <div class="exp-item">
+                    <div class="exp-info">
+                        <h3>Grado Superior en Desarrollo de Aplicaciones Web - La Salle Gracia</h3>
+                        <p>Formación integral en desarrollo frontend y backend, bases de datos, despliegue y buenas prácticas de programación.</p>
+                    </div>
+                    <span class="exp-date">2025 - 2027</span>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-info">
+                        <h3>Bachillerato tecnologico</h3>
+                        <!-- <p>Creación de interfaces modernas, sitios web responsivos y aplicaciones completas aplicando HTML, CSS, JavaScript y PHP.</p> -->
+                    </div>
+                    <span class="exp-date">2025 - Actualidad</span>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-info">
+                        <h3>Prácticas de Desarrollo Web (FCT)</h3>
+                        <p>Colaboración en equipo para el mantenimiento, maquetación y mejora de funcionalidades en aplicaciones web reales.</p>
+                    </div>
+                    <span class="exp-date">2026</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contacto">
+            <h2>Trabajemos<br>juntos</h2>
+            <a class="btn" href="mailto:tu@correo.com">joelmartinotero@gmail.com</a>
+        </section>
+
+        <footer><span>© 2026 Joel Martin</span><span>Github  · LinkedIn</span></footer>
+    </div>
+</body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const track = document.querySelector('.track');
+    const group = track?.querySelector('.group');
+    if (!track || !group || track.dataset.loopReady) return;
+
+    track.dataset.loopReady = 'true';
+
+    // Duplica el grupo una sola vez para tener dos mitades idénticas (A + B)
+    const clone = group.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  });
+</script>
+
 </html>
